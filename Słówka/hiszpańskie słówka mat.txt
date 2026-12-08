@@ -1,0 +1,142 @@
+la suma - dodawanie
+la resta - odejmowanie
+la multiplicación - mnożenie
+la división - dzielenie
+más - plus
+menos - minus
+por - razy
+entre - podzielone przez
+el signo igual - znak równości
+el resultado - wynik
+el resto - reszta z dzielenia
+la fracción - ułamek
+el numerador - licznik ułamka
+el denominador - mianownik ułamka
+la potencia - potęga
+el exponente - wykładnik
+la raíz cuadrada - pierwiastek kwadratowy
+el porcentaje - procent
+el número natural - liczba naturalna
+el número entero - liczba całkowita
+el número racional - liczba wymierna
+el número irracional - liczba niewymierna
+el número real - liczba rzeczywista
+el número complejo - liczba zespolona
+el número primo - liczba pierwsza
+el valor absoluto - wartość bezwzględna
+la parte real - część rzeczywista
+la parte imaginaria - część urojona
+el número par - liczba parzysta
+el número impar - liczba nieparzysta
+el divisor - dzielnik
+el múltiplo - wielokrotność
+la variable - zmienna
+la constante - stała
+el coeficiente - współczynnik
+el polinomio - wielomian
+el grado - stopień wielomianu
+la ecuación - równanie
+la desigualdad - nierówność
+el sistema de ecuaciones - układ równań
+la incógnita - niewiadoma
+la solución - rozwiązanie
+el conjunto - zbiór
+el elemento - element zbioru
+el subconjunto - podzbiór
+el conjunto vacío - zbiór pusty
+la unión - suma zbiorów
+la intersección - przekrój zbiorów
+el complemento - dopełnienie zbioru
+el producto cartesiano - iloczyn kartezjański
+la relación de equivalencia - relacja równoważności
+la clase de equivalencia - klasa abstrakcji
+la cardinalidad - moc zbioru
+el conjunto numerable - zbiór przeliczalny
+la proposición - zdanie logiczne
+la negación - negacja
+la implicación - implikacja
+la equivalencia - równoważność
+el axioma - aksjomat
+la definición - definicja
+el teorema - twierdzenie
+el lema - lemat
+el corolario - wniosek
+la demostración - dowód
+el contraejemplo - kontrprzykład
+la función - funkcja
+el dominio - dziedzina
+el codominio - przeciwdziedzina
+la imagen - obraz funkcji
+la inyección - iniekcja
+la sobreyección - suriekcja
+la biyección - bijekcja
+la función inversa - funkcja odwrotna
+la composición de funciones - złożenie funkcji
+la sucesión - ciąg
+el límite - granica
+la continuidad - ciągłość
+la convergencia - zbieżność
+la divergencia - rozbieżność
+la derivada - pochodna
+la derivada parcial - pochodna cząstkowa
+el diferencial - różniczka
+el gradiente - gradient
+la integral - całka
+la integral definida - całka oznaczona
+la integral indefinida - całka nieoznaczona
+la serie - szereg
+el radio de convergencia - promień zbieżności
+la ecuación diferencial - równanie różniczkowe
+el punto crítico - punkt krytyczny
+el extremo local - ekstremum lokalne
+el punto de inflexión - punkt przegięcia
+la asíntota - asymptota
+el vector - wektor
+el espacio vectorial - przestrzeń wektorowa
+el subespacio vectorial - podprzestrzeń wektorowa
+la base - baza przestrzeni
+la dimensión - wymiar przestrzeni
+la combinación lineal - kombinacja liniowa
+la independencia lineal - liniowa niezależność
+la transformación lineal - przekształcenie liniowe
+el núcleo - jądro przekształcenia
+la matriz - macierz
+el determinante - wyznacznik macierzy
+la traza - ślad macierzy
+el rango - rząd macierzy
+la matriz inversa - macierz odwrotna
+la matriz traspuesta - macierz transponowana
+la matriz identidad - macierz jednostkowa
+el autovalor - wartość własna
+el autovector - wektor własny
+el producto escalar - iloczyn skalarny
+el producto vectorial - iloczyn wektorowy
+la ortogonalidad - ortogonalność
+la operación binaria - działanie dwuargumentowe
+el grupo - grupa
+el subgrupo - podgrupa
+el grupo abeliano - grupa abelowa
+el anillo - pierścień
+el cuerpo - ciało
+el ideal - ideał
+el homomorfismo - homomorfizm
+el isomorfismo - izomorfizm
+el automorfismo - automorfizm
+el grupo cociente - grupa ilorazowa
+el espacio métrico - przestrzeń metryczna
+el espacio topológico - przestrzeń topologiczna
+el entorno - otoczenie punktu
+el conjunto abierto - zbiór otwarty
+el conjunto cerrado - zbiór domknięty
+el conjunto compacto - zbiór zwarty
+el conjunto conexo - zbiór spójny
+la norma - norma
+el espacio de Banach - przestrzeń Banacha
+el espacio de Hilbert - przestrzeń Hilberta
+el operador - operator
+el funcional - funkcjonał
+la medida - miara
+la probabilidad - prawdopodobieństwo
+la variable aleatoria - zmienna losowa
+la esperanza matemática - wartość oczekiwana
+la varianza - wariancja

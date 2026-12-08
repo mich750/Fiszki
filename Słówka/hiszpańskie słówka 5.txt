@@ -1,0 +1,100 @@
+la salud - zdrowie
+la enfermedad - choroba
+el dolor - ból
+la fiebre - gorączka
+la herida - rana
+la pastilla - tabletka
+la tos - kaszel
+la gripe - grypa
+el paciente - pacjent
+el síntoma - objaw
+el ordenador - komputer
+el teléfono - telefon
+la pantalla - ekran
+el teclado - klawiatura
+el mensaje - wiadomość
+la cámara - aparat fotograficzny
+la contraseña - hasło
+el correo - poczta
+el archivo - plik
+la batería - bateria
+la nevera - lodówka
+el horno - piekarnik
+la ducha - prysznic
+el jabón - mydło
+la toalla - ręcznik
+el cepillo - szczotka
+la sábana - prześcieradło
+la almohada - poduszka
+la alfombra - dywan
+la cortina - zasłona
+el ascensor - winda
+las escaleras - schody
+el garaje - garaż
+el tejado - dach
+el sótano - piwnica
+el timbre - dzwonek do drzwi
+el traje - garnitur
+la corbata - krawat
+las gafas - okulary
+el reloj - zegarek
+el paraguas - parasol
+el botón - guzik
+el anillo - pierścionek
+el collar - naszyjnik
+la mantequilla - masło
+el arroz - ryż
+la pasta - makaron
+la harina - mąka
+la miel - miód
+el chocolate - czekolada
+el jamón - szynka
+el zumo - sok
+la sartén - patelnia
+la olla - garnek
+la niebla - mgła
+el volcán - wulkan
+el desierto - pustynia
+la selva - dżungla
+la costa - wybrzeże
+la ola - fala
+el valle - dolina
+la hierba - trawa
+el elefante - słoń
+el tigre - tygrys
+el mono - małpa
+la serpiente - wąż
+la mariposa - motyl
+la abeja - pszczoła
+la tortuga - żółw
+el delfín - delfin
+feliz - szczęśliwy
+triste - smutny
+rico - bogaty
+pobre - biedny
+ancho - szeroki
+estrecho - wąski
+alto - wysoki
+bajo - niski
+largo - długi
+corto - krótki
+lleno - pełny
+vacío - pusty
+creer - wierzyć
+cambiar - zmieniać
+elegir - wybierać
+decidir - decydować
+explicar - wyjaśniać
+prometer - obiecywać
+intentar - próbować
+permitir - pozwalać
+prohibir - zabraniać
+preferir - woleć
+romper - łamać
+reparar - naprawiać
+el miedo - strach
+la alegría - radość
+el secreto - tajemnica
+el éxito - sukces
+el silencio - cisza
+el ruido - hałas

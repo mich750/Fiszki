@@ -1,0 +1,100 @@
+la habitación - pokój
+el baño - łazienka
+el salón - salon
+el balcón - balkon
+el jardín - ogród
+la pared - ściana
+el suelo - podłoga
+el techo - sufit
+el espejo - lustro
+el armario - szafa
+la lámpara - lampa
+la llave - klucz
+el aeropuerto - lotnisko
+la estación - dworzec
+la parada - przystanek
+el hotel - hotel
+el restaurante - restauracja
+el banco - bank
+el cine - kino
+el teatro - teatr
+el museo - muzeum
+la biblioteca - biblioteka
+la iglesia - kościół
+el parque - park
+la plaza - plac
+el autobús - autobus
+el metro - metro
+el taxi - taksówka
+la bicicleta - rower
+la maleta - walizka
+el pasaporte - paszport
+la tierra - ziemia
+el aire - powietrze
+la estrella - gwiazda
+la nube - chmura
+la tormenta - burza
+la piedra - kamień
+la arena - piasek
+el papel - papier
+el león - lew
+el oso - niedźwiedź
+el lobo - wilk
+el ratón - mysz
+el conejo - królik
+el cerdo - świnia
+la oveja - owca
+la araña - pająk
+grande - duży
+pequeño - mały
+bueno - dobry
+malo - zły
+nuevo - nowy
+viejo - stary
+joven - młody
+rápido - szybki
+lento - wolny
+caro - drogi
+barato - tani
+bonito - ładny
+feo - brzydki
+difícil - trudny
+fuerte - silny
+débil - słaby
+rojo - czerwony
+azul - niebieski
+verde - zielony
+amarillo - żółty
+negro - czarny
+blanco - biały
+gris - szary
+entender - rozumieć
+buscar - szukać
+encontrar - znajdować
+recordar - pamiętać
+olvidar - zapominać
+dejar - zostawiać
+ganar - wygrywać
+sentir - czuć
+nadar - pływać
+levantarse - wstawać
+lavarse - myć się
+llamar - dzwonić
+enviar - wysyłać
+recibir - otrzymywać
+dar - dawać
+el policía - policjant
+el bombero - strażak
+el camarero - kelner
+el abogado - prawnik
+el cartero - listonosz
+el dentista - dentysta
+el problema - problem
+la solución - rozwiązanie
+la verdad - prawda
+la mentira - kłamstwo
+el peligro - niebezpieczeństwo
+la música - muzyka
+la película - film
+siempre - zawsze
+nunca - nigdy

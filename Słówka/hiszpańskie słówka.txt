@@ -97,3 +97,39 @@ la tarde - popołudnie
 la medianoche - północ
 el minuto - minuta
 la hora - godzina
+todavía - jeszcze
+ningún - żaden
+acabas - dopiero co
+seguro - na pewno
+la merienda - przekąska
+bastande - całkiem
+paracer - wydawać się
+apuntar - celować
+tardar - zająć
+el consejo - wskazówka
+fácil - łatwy
+recto - prosty
+el ladrón - złodziej
+el despacho - biuro
+nadie - nikt
+ligero - lekki
+compartir - dzielić się
+charlar - rozmawiać
+el sabor - smak
+además - ponadto
+el sobre - temat
+tierno - delikatny
+sacar - wyciągnąć
+rodear - otoczyć
+exigente - wymagający
+bastante - całkiem
+la mente - umysł
+la supervivencia - przetrwanie
+la obra - dzieło
+recopilar - gromadzić
+la complejidad - złożoność
+el parecido - podobieństwo
+ingenioso - pomysłowy
+el pasatiempo - rozrywka
+el reto - wyzwanie
+estupendo - świetnie

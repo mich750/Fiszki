@@ -3,7 +3,7 @@ import tkinter as tk
 import zmienne as z
 
 def przygotuj():
-    f = open(r'hiszpańskie słówka 2.txt', 'r', encoding="utf-8")
+    f = open(r'Słówka\hiszpańskie słówka 8.txt', 'r', encoding="utf-8")
     slowka=[]
     for line in f:
         slowka.append(line)

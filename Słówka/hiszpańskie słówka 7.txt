@@ -1,0 +1,100 @@
+el diente - ząb
+la lengua - język (narząd)
+el labio - warga
+la piel - skóra
+la garganta - gardło
+el hombro - bark
+la mejilla - policzek
+la barbilla - broda (część twarzy)
+la ceja - brew
+el cerebro - mózg
+el águila - orzeł
+el búho - sowa
+el murciélago - nietoperz
+la ardilla - wiewiórka
+la cebra - zebra
+el cocodrilo - krokodyl
+la hormiga - mrówka
+el mosquito - komar
+el canguro - kangur
+la paloma - gołąb
+el tranvía - tramwaj
+el vuelo - lot
+el andén - peron
+la aduana - urząd celny
+el barco - statek
+la frontera - granica
+el túnel - tunel
+el semáforo - sygnalizator świetlny
+la ley - ustawa
+la regla - zasada
+la paz - pokój (spokój)
+la guerra - wojna
+la sociedad - społeczeństwo
+el testigo - świadek
+la cárcel - więzienie
+la sorpresa - niespodzianka
+la libertad - wolność
+la vergüenza - wstyd
+el orgullo - duma
+la suerte - szczęście (los)
+el paisaje - krajobraz
+el trueno - grzmot
+el arcoíris - tęcza
+el barro - błoto
+el polvo - kurz
+la rama - gałąź
+la raíz - korzeń
+el prado - łąka
+la manta - koc
+la cuerda - sznurek
+el hilo - nić
+el clavo - gwóźdź
+el tornillo - śruba
+el pegamento - klej
+la vela - świeca
+la cerilla - zapałka
+el mechero - zapalniczka
+el peine - grzebień
+el vinagre - ocet
+la mostaza - musztarda
+la salsa - sos
+la galleta - ciastko
+el caramelo - cukierek
+la almendra - migdał
+el pepino - ogórek
+la espinaca - szpinak
+el científico - naukowiec
+el actor - aktor
+el piloto - pilot
+el electricista - elektryk
+el carpintero - stolarz
+el veterinario - weterynarz
+el fontanero - hydraulik
+el fotógrafo - fotograf
+tranquilo - spokojny
+divertido - zabawny
+aburrido - nudny
+cansado - zmęczony
+sano - zdrowy
+útil - przydatny
+inútil - bezużyteczny
+puntual - punktualny
+educado - wychowany
+profundo - głęboki
+nervioso - nerwowy
+delgado - szczupły
+seguir - kontynuować
+mostrar - pokazywać
+pedir - prosić
+apagar - gasić
+traer - przynosić
+ofrecer - oferować
+tocar - dotykać
+oír - słyszeć
+oler - pachnieć
+guardar - chować
+temprano - wcześnie
+pronto - wkrótce
+juntos - razem
+casi - prawie

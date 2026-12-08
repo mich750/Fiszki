@@ -4,8 +4,6 @@ el vecino - sąsiad
 la vecina - sąsiadka
 el hombre - mężczyzna
 la mujer - kobieta
-el niño - dziecko (chłopiec)
-la niña - dziecko (dziewczynka)
 la gente - ludzie
 la persona - osoba
 el nombre - imię
@@ -45,7 +43,7 @@ venir - przychodzić
 correr - biegać
 caminar - spacerować
 dormir - spać
-despertarse  - budzić się
+despertarse - budzić się
 comer - jeść
 beber - pić
 cocinar - gotować
@@ -83,9 +81,8 @@ poner - kłaść
 usar - używać
 esperar - czekać
 viajar - podróżować
-conducir - prowadzić (auto)
+conducir - prowadzić (samochód)
 volar - latać
 volver - wracać
 empezar - zaczynać
 terminar - kończyć
-jugar - grać

@@ -1,7 +1,5 @@
 el profesor - nauczyciel
-la profesora - nauczycielka
 el estudiante - uczeń
-la estudiante - uczennica
 el libro - książka
 la página - strona
 el cuaderno - zeszyt
@@ -12,7 +10,7 @@ la pizarra - tablica
 la clase - lekcja
 el examen - egzamin
 la nota - ocena
-el idioma - język
+el idioma - język (np. obcy)
 la palabra - słowo
 la frase - zdanie
 la pregunta - pytanie
@@ -75,7 +73,7 @@ la pimienta - pieprz
 el huevo - jajko
 el queso - ser
 la carne - mięso
-el pescado - ryba
+el pescado - ryba (mięso)
 el pollo - kurczak
 la sopa - zupa
 la ensalada - sałatka

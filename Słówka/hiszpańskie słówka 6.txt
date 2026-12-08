@@ -1,0 +1,100 @@
+el pelo - włosy
+el cuello - szyja
+el pecho - klatka piersiowa
+el estómago - żołądek
+el dedo - palec
+la uña - paznokieć
+la rodilla - kolano
+el codo - łokieć
+el hueso - kość
+la espalda - plecy
+el gobierno - rząd
+el presidente - prezydent
+el soldado - żołnierz
+el arquitecto - architekt
+el ingeniero - inżynier
+el mecánico - mechanik
+el juez - sędzia
+el jefe - szef
+la empresa - firma
+el contrato - umowa
+la botella - butelka
+la lata - puszka
+el paquete - paczka
+el sobre - koperta
+las tijeras - nożyczki
+el martillo - młotek
+el plástico - plastik
+el metal - metal
+el oro - złoto
+el hierro - żelazo
+la radio - radio
+la televisión - telewizja
+el periódico - gazeta
+la revista - czasopismo
+la novela - powieść
+el poema - wiersz
+el concierto - koncert
+la fiesta - impreza
+las vacaciones - wakacje
+la piscina - basen
+el fútbol - piłka nożna
+el estadio - stadion
+el deporte - sport
+el equipo - drużyna
+el campeón - mistrz
+el premio - nagroda
+la pera - gruszka
+el melocotón - brzoskwinia
+la cereza - wiśnia
+la piña - ananas
+la ciruela - śliwka
+la nuez - orzech
+el maíz - kukurydza
+la tarta - tort
+el océano - ocean
+la cueva - jaskinia
+la cascada - wodospad
+la colina - wzgórze
+el planeta - planeta
+el espacio - kosmos
+el universo - wszechświat
+el amanecer - wschód słońca
+el atardecer - zachód słońca
+el rayo - piorun
+el pato - kaczka
+el zorro - lis
+la rana - żaba
+la mosca - mucha
+el tiburón - rekin
+la ballena - wieloryb
+el camello - wielbłąd
+la jirafa - żyrafa
+el ciervo - jeleń
+el pingüino - pingwin
+pesado - ciężki
+oscuro - ciemny
+claro - jasny
+duro - twardy
+suave - miękki
+caliente - gorący
+seco - suchy
+mojado - mokry
+cómodo - wygodny
+amable - uprzejmy
+inteligente - inteligentny
+importante - ważny
+sonreír - uśmiechać się
+reír - śmiać się
+llorar - płakać
+gritar - krzyczeć
+nacer - rodzić się
+crecer - rosnąć
+caer - upadać
+girar - skręcać
+cuidar - opiekować się
+odiar - nienawidzić
+ahora - teraz
+después - potem
+cerca - blisko
+lejos - daleko

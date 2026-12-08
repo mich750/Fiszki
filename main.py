@@ -6,7 +6,7 @@ import zmienne as z
 root=tk.Tk()
 root.attributes('-fullscreen', True)
 
-slowko=tk.Label(root, text='aaa', font=('Arial', 40), anchor='center', justify='center', width=45)
+slowko=tk.Label(root, text='', font=('Arial', 40), anchor='center', justify='center', width=45)
 slowko.place(x=70, y=150)
 tekst=tk.Text(root, font=('Arial', 40), width=35, height=1)
 tekst.place(x=250, y=280)
